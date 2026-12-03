@@ -5,7 +5,7 @@
 class Willy < Formula
   desc "A daily brief of your WhatsApp, written by Claude. Read-only."
   homepage "https://github.com/agentic-incubator/willy"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "ffmpeg"
@@ -14,16 +14,16 @@ class Willy < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/agentic-incubator/willy/releases/download/v0.1.0/willy_0.1.0_darwin_amd64.tar.gz"
-      sha256 "cbb15d6e8b138ed08a5b8eaa424bfe3075f8f9f3647e93f21586a08248116ad3"
+      url "https://github.com/agentic-incubator/willy/releases/download/v0.2.0/willy_0.2.0_darwin_amd64.tar.gz"
+      sha256 "d995b10f0e22d32fe5d3ec1f4bec6fb4f0c1cfc12a9a66345c0a5cbecbaabe7c"
 
       define_method(:install) do
         bin.install "willy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/agentic-incubator/willy/releases/download/v0.1.0/willy_0.1.0_darwin_arm64.tar.gz"
-      sha256 "b9363a0a606dd21f83ddb17c7d9dbba8f715ecd622591af7758a658722f1db86"
+      url "https://github.com/agentic-incubator/willy/releases/download/v0.2.0/willy_0.2.0_darwin_arm64.tar.gz"
+      sha256 "1016bb66184494510564f425b60b0c8af0401bef5010cbe72d8b266c0fd61ac1"
 
       define_method(:install) do
         bin.install "willy"
@@ -33,15 +33,15 @@ class Willy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agentic-incubator/willy/releases/download/v0.1.0/willy_0.1.0_linux_amd64.tar.gz"
-      sha256 "63fa30a735d1d0b340c7e72c0bf0c230f6933176978b5cace73d53a9d792deea"
+      url "https://github.com/agentic-incubator/willy/releases/download/v0.2.0/willy_0.2.0_linux_amd64.tar.gz"
+      sha256 "bb2b86dc60ee3aa1642bbd39f52cffde911d29f321495028f6b4abbd49dbc49f"
       define_method(:install) do
         bin.install "willy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agentic-incubator/willy/releases/download/v0.1.0/willy_0.1.0_linux_arm64.tar.gz"
-      sha256 "cf7f0b6327a830d95a8da0bc3de44eebd55d4d7b0e3dd3b71a588c86fc65392c"
+      url "https://github.com/agentic-incubator/willy/releases/download/v0.2.0/willy_0.2.0_linux_arm64.tar.gz"
+      sha256 "a1b3db2db697af89e754248424e9f69ecc441de75526072140edf750cb90d4c0"
       define_method(:install) do
         bin.install "willy"
       end
